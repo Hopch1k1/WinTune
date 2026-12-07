@@ -1,0 +1,859 @@
+1394ohci	Performance,Energy,Risky		
+3ware	Performance,Energy,Risky	Аппаратные RAID-контроллеры	
+AarSvc	Performance,Energy,Risky		
+acpi			
+AcpiAudioCompositorInbox			
+acpidev	Performance,Energy,Risky	Устройства ввода / Тачпад, сенсорный экран и ACPI	
+acpiex	Performance,Energy,Risky	Устройства ввода / Тачпад, сенсорный экран и ACPI	TouchPad, TouchScreen
+acpipagr	Performance,Energy,Risky	Устройства ввода / Тачпад, сенсорный экран и ACPI	
+acpipmi	Performance,Energy,Risky	Устройства ввода / Тачпад, сенсорный экран и ACPI	
+acpitime	Performance,Energy,Risky	Устройства ввода / Тачпад, сенсорный экран и ACPI	
+ACPIVPC			
+acx01000	Performance,Energy,Risky		
+AdobeARMservice			
+adp80xx	Performance,Energy,Risky		
+ADPSvc	Performance,Energy,Risky		
+afd			
+afunix	Performance,Energy,Risky		SteamMillennium, HyperV, WSL
+ahcache			
+AJRouter	Performance,Energy,Risky		
+ALG	Performance,Energy,Risky		
+AMD Crash Defender Service	Performance,Energy,Risky	AMD / Графический процессор	
+AMD External Events Utility	Performance,Energy,Risky	AMD / Графический процессор	
+amdacpbus		AMD	
+amdacpksl		AMD	
+amdfendr	Performance,Energy,Risky	AMD	
+amdfendrmgr	Performance,Energy,Risky	AMD	
+amdgpio*	Performance,Energy,Risky	Устройства ввода / Тачпад, сенсорный экран и ACPI	TouchPad, TouchScreen
+amdi2c	Performance,Energy,Risky	Устройства ввода / Тачпад, сенсорный экран и ACPI	TouchPad
+amdk8	Performance,Energy,Risky	AMD	
+Amdkmdag		AMD	
+amdkmpfd		AMD	
+AmdMicroPEP		AMD	
+AMDPCIDev		AMD	
+amdppm	Performance,Energy,Risky	AMD	CPUAMD
+amdpsp		AMD	
+AMDRyzenMasterDriver*		AMD / Ryzen Master	
+AMDSAFD		AMD	
+amdsata	Performance,Energy,Risky	AMD	CPUAMD
+amdsbs	Performance,Energy,Risky	AMD	
+amduw*		AMD / Графический процессор	
+amdwddmg		AMD	
+amdwps	Performance,Risky	AMD	
+amdxata	Performance,Energy,Risky	AMD	
+AMDXE		AMD	
+appID	Performance,Energy,Risky		
+AppIDSvc	Performance,Energy,Risky		
+appinfo			
+AppleLowerFilter			
+AppleSSD	Performance,Energy,Risky		
+applockerfltr	Performance,Energy,Risky		
+AppMgmt	Performance,Energy,Risky	Групповая политика	
+AppReadiness			MSAccount, Domain, MSStore, Xbox
+AppVClient	Performance,Energy,Risky		HyperV
+appvstrm	Performance,Energy,Risky		HyperV
+appvvemgr	Performance,Energy,Risky		HyperV
+appvvfs	Performance,Energy,Risky		HyperV
+appxsvc			
+ApxSvc	Performance,Risky		
+arcsas	Performance,Energy,Risky		
+ArmouryCrateService		Игровые центры и периферия / Asus	
+asComSvc		Игровые центры и периферия / Asus	
+AssignedAccessManagerSvc	Performance,Energy,Risky		
+Asus		Игровые центры и периферия / Asus	
+AsusCertService		Игровые центры и периферия / Asus	
+Asusgio3		Игровые центры и периферия / Asus	
+Asusm		Игровые центры и периферия / Asus	
+AsusROGLSLService		Игровые центры и периферия / Asus	
+asyncmac	Performance,Energy,Risky		
+atapi	Performance,Energy,Risky	IDE интерфейс	IDE
+AtherosSvc			
+AtiHDAudioService		AMD	
+audioendpointbuilder			
+audiosrv			
+AUEPLauncher	Performance,Energy,Risky	AMD	
+autotimesvc	Performance,Energy,Risky		
+AxInstSV	Performance,Energy,Risky		
+b06bdrv	Performance,Energy,Risky	Broadcom	
+bam	Performance,Energy,Risky		
+basicdisplay			
+basicrender			
+BcastDVRUserService	Performance,Energy,Risky	Xbox DVR	
+bcmfn2	Performance,Energy,Risky		
+BDESVC	Performance,Energy,Risky		BitLocker
+beep	Performance,Energy,Risky		
+BFE			
+Bfs	Performance,Energy,Risky		
+BHTPCRDR			
+bindflt			
+BITS			
+BluetoothUserService	Performance,Energy,Risky		Bluetooth
+bowser	Performance,Energy,Risky		SharedDirsAndDisks, Domain
+brave		Браузеры / Brave	
+BraveElevationService		Браузеры / Brave	
+bravem		Браузеры / Brave	
+brokeninfrastructure			
+BrokerInfrastructure			
+BTAGService	Performance,Energy,Risky		Bluetooth
+BtFilter			
+btha2dp	Performance,Energy,Risky		Bluetooth
+BthAvctpSvc	Performance,Energy,Risky		Bluetooth
+bthenum	Performance,Energy,Risky		Bluetooth, NightLight
+BthHFAud			
+bthhfenum	Performance,Energy,Risky		Bluetooth
+bthleenum	Performance,Energy,Risky		Bluetooth
+bthmini	Performance,Energy,Risky		Bluetooth
+bthmodem	Performance,Energy,Risky		Bluetooth
+BthPan			
+bthport	Performance,Energy,Risky		Bluetooth
+bthserv	Performance,Energy,Risky		WiFi, Bluetooth, Printer, RtlWlan, SeleenUI
+bthusb	Performance,Energy,Risky		Bluetooth
+bttflt	Performance,Energy,Risky		
+buttonconverter	Performance,Energy,Risky		VolumeKeys
+cad	Performance,Risky		
+camsvc			
+captureservice			
+cbdhsvc			
+ccmemorycleaner		CrystalCry	
+cctempcleaner		CrystalCry	
+cctimerresolution		CrystalCry	
+CDD			
+cdfs	Performance,Energy,Risky	Дискета и компакт диск / Компакт диск	CDDrive
+CDPSvc			
+CDPSvc			
+CDPUserSvc			
+cdrom	Performance,Energy,Risky	Дискета и компакт диск / Компакт диск	Printer, CDDrive
+CertPropSvc	Performance,Energy,Risky		
+cht4iscsi	Performance,Energy,Risky		
+cht4vbd	Performance,Energy,Risky		
+cimfs	Performance,Energy,Risky		
+circlass	Performance,Energy,Risky		
+cldflt	Performance,Energy,Risky		OneDrive
+clfs			
+ClickToRunSvc			
+ClipSVC			
+CloudBackupRestoreSvc	Performance,Energy,Risky		
+cloudidsvc	Performance,Energy,Risky		
+cmbatt	Performance,Energy,Risky		Battery
+cng			
+cnghwassist	Performance,Energy,Risky		
+compositebus			
+comsysapp	Performance,Energy,Risky		
+condrv			
+ConsentUxUserSvc	Performance,Energy,Risky		
+coremessagingregistar			
+CoreMessagingRegistrar			
+CorsairCpuIdService		Игровые центры и периферия / Corsair	
+CorsairDeviceListerService		Игровые центры и периферия / Corsair	
+cphs	Performance,Energy,Risky	Intel	
+cplspcon	Performance,Energy,Risky	Intel	
+credentialenrollmentmanagerusersvc	Performance,Energy,Risky		WindowsHello
+CryptSvc			
+csc	Performance,Energy,Risky	Автономные файлы	
+CscService	Performance,Energy,Risky	Автономные файлы	
+dam	Performance,Energy,Risky		
+dcomlaunch			
+dcsvc	Performance,Energy,Risky		
+defragsvc	Performance,Energy,Risky		BitLocker
+deviceassociationbrokersvc	Performance,Energy,Risky		
+deviceassociationservice			
+deviceinstall			
+devicepickerusersvc	Performance,Energy,Risky		
+devicesflowusersvc			
+devmap	Performance,Risky		
+DevQueryBroker	Performance,Energy,Risky		
+dfsc	Performance,Energy,Risky		
+dhcp			
+diagnosticshub.standardcollector.service	Performance,Energy,Risky		
+diagsvc	Performance,Energy,Risky		
+DiagTrack	Performance,Energy,Risky		
+dialogblockingservice	Performance,Energy,Risky		
+disk			
+DispBrokerDesktopSvc			
+DisplayEnhancementService	Performance,Energy,Risky		Battery
+DisplayMux	Performance,Risky		
+DmEnrollmentSvc	Performance,Energy,Risky		
+dmvsc	Performance,Energy,Risky		HyperV
+dmwappushservice	Performance,Energy,Risky		
+Dnscache			
+DolbyDAXAPI			
+DoSvc			MSStore, Xbox
+dot3svc	Performance,Energy,Risky		
+DPS	Performance,Energy,Risky		TrafficLimit
+dptf_acpi			
+dptf_cpu			
+drmkaud	Performance,Energy,Risky		
+DsmSvc	Performance,Energy,Risky		Bluetooth, Printer
+DsSvc	Performance,Energy,Risky		
+DURGODICE0083		Игровые центры и периферия	
+DusmSvc	Performance,Energy,Risky		TrafficLimit
+dxgkml			
+DXGKrnl			
+e1*			
+e1g60			
+EABackgroundService		Игровые лаунчеры	
+Eaphost	Performance,Energy,Risky		VirtualDesktop, MiraCast
+ebdrv	Performance,Energy,Risky	Broadcom	
+ebdrv0	Performance,Energy,Risky	Broadcom	
+edgeupdate		Браузеры / Microsoft Edge	
+edgeupdatem		Браузеры / Microsoft Edge	
+EFS	Performance,Energy,Risky		MSAccount, Domain, MSStore, Xbox
+ehstorclass			
+ehstortcgdrv			
+embeddedmode	Performance,Energy,Risky		
+EneTechIo		Игровые центры и периферия / MSI	
+EntAppSvc	Performance,Energy,Risky		
+EpicOnlineServices		Игровые лаунчеры	
+errdev	Performance,Energy,Risky		
+esif_lf			
+esifsvc			
+ETD		Устройства ввода / Клавиатура и компьютерная мышь	
+ETDHCF			
+ETDService			
+eventlog			
+eventsystem			
+ExecutionContext			MobNetwork
+exfat			
+FACEIT		Faceit	
+FACEITService		Faceit	
+fastfat			
+Fax	Performance,Energy,Risky		
+fdc	Performance,Energy,Risky	Дискета и компакт диск / Дискета	
+fdPHost	Performance,Energy,Risky		
+FDResPub	Performance,Energy,Risky		
+fhsvc	Performance,Energy,Risky		
+filecrypt			
+fileinfo			
+filetrace	Performance,Energy,Risky		
+flpydisk	Performance,Energy,Risky	Дискета и компакт диск / Дискета	
+fltmgr			
+FMAPOService			
+Focusrite Control Server		Звуковые карты / Focusrite	
+FocusritePCIeSwRoot		Звуковые карты / Focusrite	
+FocusriteUsb		Звуковые карты / Focusrite	
+FocusriteUsbAudio		Звуковые карты / Focusrite	
+FocusriteUsbMidi		Звуковые карты / Focusrite	
+FocusriteUsbSwRoot		Звуковые карты / Focusrite	
+FontCache	Performance,Energy,Risky		
+FrameServer	Performance,Energy,Risky		WebCam
+FrameServerMonitor	Performance,Energy,Risky		
+fs_rec			
+fsdepends	Performance,Energy,Risky		IsoMount, HyperV, WSL
+fse			
+fvevol			
+FvSvc	Risky	Nvidia / Графический процессор	
+GalaxyClientService		Игровые лаунчеры / Gog Galaxy	
+GalaxyCommunication		Игровые лаунчеры / Gog Galaxy	
+GameInputSvc			
+GameSDK Service		Игровые центры и периферия / Asus	
+gencounter	Performance,Energy,Risky		HyperV
+genericusbfn	Performance,Energy,Risky		
+GenPass	Performance,Energy,Risky		
+GoogleChromeElevationService		Браузеры / Google Chrome	
+GoogleUpdater*		Браузеры / Google Chrome	
+gpioclx0101	Performance,Energy,Risky	Устройства ввода / Тачпад, сенсорный экран и ACPI	TouchPad, TouchScreen
+gpsvc	Performance,Energy,Risky	Групповая политика	
+gpuenergydrv	Performance,Risky		
+GraphicsPerfSvc	Performance,Energy,Risky		
+gupdate		Браузеры / Google Chrome	
+gupdatem		Браузеры / Google Chrome	
+hcmon		VMware	
+hdaudaddservice			
+hdaudbus			
+HgClientService			
+hidbatt	Performance,Energy,Risky		
+hidbth	Performance,Energy,Risky		Bluetooth, Controller
+hidi2c	Performance,Energy,Risky	Устройства ввода / Тачпад, сенсорный экран и ACPI	TouchPad, TouchScreen
+hidinterrupt	Performance,Energy,Risky		ACPIHID
+hidir	Performance,Energy,Risky		
+hidserv			
+hidspi	Performance,Energy,Risky		
+HidSpiCx	Performance,Energy,Risky		
+HidUsb		USB	
+HNS			
+hnswfpdriver			
+hpsAMD	Performance,Energy,Risky		
+Hsp	Performance,Energy,Risky		
+http			BlueStacks, VisualStudio, Printer
+hvcrash	Performance,Energy,Risky		HyperV
+HvHost	Performance,Energy,Risky		HyperV
+hvservice			
+hvsocketcontrol			
+HWiNFO*		HWiNFO	
+hwnclx0101	Performance,Energy,Risky		
+hwpolicy			
+hyperkbd	Performance,Energy,Risky		HyperV
+hypervideo	Performance,Energy,Risky		HyperV
+I3CHost	Performance,Risky	Устройства I3C	
+i8042prt		Устройства ввода / Клавиатура и компьютерная мышь	
+iagpio	Performance,Energy,Risky	Устройства ввода / Тачпад, сенсорный экран и ACPI	TouchPad
+iai2c	Performance,Energy,Risky	Устройства ввода / Тачпад, сенсорный экран и ACPI	TouchPad
+ialpss2i_gpio2	Performance,Energy,Risky	Intel	
+ialpss2i_gpio2_bxt_p	Performance,Energy,Risky	Intel	
+ialpss2i_gpio2_cnl	Performance,Energy,Risky	Intel	
+ialpss2i_gpio2_glk	Performance,Energy,Risky	Устройства ввода / Тачпад, сенсорный экран и ACPI	TouchPad
+ialpss2i_i2c	Performance,Energy,Risky	Intel	
+ialpss2i_i2c_bxt_p	Performance,Energy,Risky	Intel	
+ialpss2i_i2c_cnl	Performance,Energy,Risky	Intel	
+ialpss2i_i2c_glk	Performance,Energy,Risky	Устройства ввода / Тачпад, сенсорный экран и ACPI	TouchPad
+ialpssi_gpio	Performance,Energy,Risky	Intel	
+ialpssi_i2c	Performance,Energy,Risky	Intel	
+iastorav	Performance,Energy,Risky	Аппаратные RAID-контроллеры / Intel	CPUIntel
+iastoravc	Performance,Energy,Risky	Аппаратные RAID-контроллеры / Intel	CPUIntel
+iastorv	Performance,Energy,Risky	Intel	CPUIntel
+ibbus	Performance,Energy,Risky		
+icssvc			
+iCUEUpdateService		Игровые центры и периферия / Corsair	
+igccservice		Intel	
+igfx		Intel	
+igfxCUIService*		Intel	
+IKEEXT	Performance,Energy,Risky		VPN_Proxy
+indirectkmd	Performance,Energy,Risky		VirtualDesktop, MiraCast, RDPServer
+InstallService	Performance,Energy,Risky		MSStore, Xbox
+intaud_WaveExtensible		Intel	
+IntcAzAudAddService		Realtek	
+IntcDAud		Intel	
+Intel(R) Capability Licensing Service TCP IP Interface		Intel	
+Intel(R) TPM Provisioning Service		Intel	
+intelide	Performance,Energy,Risky	IDE интерфейс	IDE
+intelpep			
+intelpmax	Performance,Risky	Intel	
+IntelPMT	Performance,Energy,Risky	Intel	
+intelppm	Performance,Risky	Intel	CPUIntel
+InventorySvc	Performance,Energy,Risky		
+iorate			
+ipfilterdriver	Performance,Energy,Risky		
+iphlpsvc	Performance,Energy,Risky		MSStore, Xbox
+ipmidrv	Performance,Energy,Risky		
+ipnat	Performance,Energy,Risky		WiFi, RtlWlan
+ipt	Performance,Energy,Risky	Intel	
+IpxlatCfgSvc	Performance,Energy,Risky		
+irmon	Performance,Energy,Risky		
+isapnp	Performance,Energy,Risky		
+iscsiprt	Performance,Energy,Risky		
+itsas35i	Performance,Energy,Risky		
+iwdbus		Intel	
+jhi_service		Intel	
+kbdclass		Устройства ввода / Клавиатура и компьютерная мышь	
+kbdhid		Устройства ввода / Клавиатура и компьютерная мышь	
+kbldfltr	Performance,Energy,Risky		
+kdnic	Performance,Energy,Risky	Сетевой адаптер отладчика ядра	Printer
+kdnic_legacy	Performance,Risky	Сетевой адаптер отладчика ядра	
+keyiso			
+KSECDD			
+ksecpkg			
+ksthunk			
+ktmrm	Performance,Energy,Risky		
+l1vhlwf			
+l2bridge			
+LanmanServer	Performance,Energy,Risky		SharedDirsAndDisks, HyperV, WSL
+LanmanWorkstation	Performance,Energy,Risky		SharedDirsAndDisks, Domain
+lfsvc	Performance,Energy,Risky		
+LGHUBUpdaterService		Игровые центры и периферия / Logitech	
+LicenseManager			
+LightKeeperService		Игровые центры и периферия / MSI	
+LITSSVC			
+lltdio	Performance,Energy,Risky		
+lltdsvc	Performance,Energy,Risky		
+lmhosts	Performance,Energy,Risky		SharedDirsAndDisks, Domain
+LocalKdc	Performance,Risky		
+logi_joy_bus_enum		Игровые центры и периферия / Logitech	
+logi_joy_vir_hid		Игровые центры и периферия / Logitech	
+logi_joy_xlcore		Игровые центры и периферия / Logitech	
+logi_lamparray		Игровые центры и периферия / Logitech	
+logi_lamparray_service		Игровые центры и периферия / Logitech	
+lsi_sas	Performance,Energy,Risky	SCSI интерфейс	
+lsi_sas2i	Performance,Energy,Risky	SCSI интерфейс	
+lsi_sas3i	Performance,Energy,Risky	SCSI интерфейс	
+lsi_sss	Performance,Energy,Risky	SCSI интерфейс	
+lsm			
+luafv	Performance,Energy,Risky		
+lunparser			
+LxpSvc	Performance,Energy,Risky		
+lxss			
+MapsBroker	Performance,Energy,Risky		
+mausbhost	Performance,Energy,Risky		
+mausbip	Performance,Energy,Risky		
+mbbcx	Performance,Energy,Risky		MobNetwork
+mcpmanagementservice	Performance,Energy,Risky		
+MDCoresvc			
+megasas	Performance,Energy,Risky	Аппаратные RAID-контроллеры / MegaSas	
+megasas2i	Performance,Energy,Risky	Аппаратные RAID-контроллеры / MegaSas	
+megasas35i	Performance,Energy,Risky	Аппаратные RAID-контроллеры / MegaSas	
+megasr	Performance,Energy,Risky	Аппаратные RAID-контроллеры / MegaSas	
+MEIx64		Intel	
+MessagingService	Performance,Energy,Risky		
+Microsoft_Bluetooth_AvrcpTransport	Performance,Energy,Risky		Bluetooth
+MicrosoftEdgeElevationService		Браузеры / Microsoft Edge	
+midisrv			
+MixedRealityOpenXRSvc	Performance,Energy,Risky		VirtualDesktop, VR_WMR
+mlx4_bus	Performance,Energy,Risky		
+mmcss			
+modem	Performance,Energy,Risky		
+monitor			Battery, NightLight
+mouclass		Устройства ввода / Клавиатура и компьютерная мышь	
+mouhid		Устройства ввода / Клавиатура и компьютерная мышь	
+mountmgr			
+MozillaMaintenance			
+mpi3drvi	Performance,Energy,Risky	Broadcom	
+mpsdrv			
+mpssvc			
+mrxdav	Performance,Energy,Risky		
+mrxsmb	Performance,Energy,Risky		SharedDirsAndDisks, Domain
+mrxsmb20	Performance,Energy,Risky		SharedDirsAndDisks, Domain
+msbridge	Performance,Energy,Risky		
+MSDTC	Performance,Energy,Risky		
+msfs			
+msgpiowin32	Performance,Energy,Risky		ScreenOrientation
+mshidkmdf	Performance,Energy,Risky	Устройства ввода	MSHID, TouchPad, TouchScreen
+mshidumdf	Performance,Energy,Risky		Bluetooth
+MSI_Central_Service		Игровые центры и периферия / MSI	
+MSI_Companion_Service		Игровые центры и периферия / MSI	
+MSIO		Игровые центры и периферия / MSI	
+msisadrv		Устройства ввода / Клавиатура и компьютерная мышь	
+MSiSCSI	Performance,Energy,Risky		
+msiserver			
+mskeyboardfilter	Performance,Energy,Risky		
+mskssrv	Performance,Energy,Risky		WebCam
+mslldp	Performance,Energy,Risky		
+mspclock	Performance,Energy,Risky		WebCam, CardCapture
+mspqm	Performance,Energy,Risky		
+msquic			
+MsQuicPrev			
+msrpc	Performance,Energy,Risky		
+MsSecCore	Performance,Energy,Risky		
+mssecflt	Performance,Energy,Risky		
+MsSecWfp	Performance,Energy,Risky		
+mssmbios			
+mstee	Performance,Energy,Risky		
+mtconfig	Performance,Energy,Risky	Устройства ввода / Тачпад, сенсорный экран и ACPI	TouchPad
+mup			
+mvumis	Performance,Energy,Risky		
+Mystic_Light_Service		Игровые центры и периферия / MSI	
+nativewifip	Performance,Energy,Risky		CloudflareWarp, WiFi, RtlWlan
+NaturalAuthentication	Performance,Energy,Risky		
+NcaSvc	Performance,Energy,Risky		
+NcbService			
+ncdautosetup	Performance,Energy,Risky		
+ndfltr	Performance,Energy,Risky		
+ndis			
+ndiscap	Performance,Energy,Risky		
+ndisimplatform	Performance,Energy,Risky		
+ndistapi	Performance,Energy,Risky		VPN_Proxy
+ndisuio	Performance,Energy,Risky		CloudflareWarp, WiFi, RtlWlan
+ndisvirtualbus	Performance,Energy,Risky		
+ndiswan	Performance,Energy,Risky		VPN_Proxy
+ndiswanlegacy	Performance,Energy,Risky		
+NDKPerf	Performance,Energy,Risky		
+ndkping	Performance,Energy,Risky		
+ndproxy	Performance,Energy,Risky		VPN_Proxy
+ndu	Performance,Energy,Risky		TrafficLimit
+netadaptercx			
+netbios	Performance,Energy,Risky		Domain
+netbt	Performance,Energy,Risky		
+Netlogon	Performance,Energy,Risky		Domain
+netman	Risky		
+netprofm			
+netr28ux			
+netsetupsvc			
+nettcpportsharing	Performance,Energy,Risky		
+netvsc	Performance,Energy,Risky		HyperV
+NetworkPrivacyPolicy	Performance,Risky		
+NgcCtnrSvc	Performance,Energy,Risky		MSAccount, OneDrive, WindowsHello, MSStore, Xbox
+NgcSvc	Performance,Energy,Risky		MSAccount, OneDrive, WindowsHello, MSStore, Xbox
+nlasvc			
+npfs			
+NPSMSvc			SeleenUI
+npsvctrig			
+nsi			
+nsiproxy			
+ntfs			
+NTIOLib_CC_Clock		Игровые центры и периферия / MSI	
+NTIOLib_MysticLight		Игровые центры и периферия / MSI	
+null			
+nvagent			
+NvContainerLocalSystem		Nvidia / Графический процессор	
+nvdimm	Performance,Energy,Risky		
+NVDisplay.ContainerLocalSystem		Nvidia / Графический процессор	
+NVHDA		Nvidia	
+nvlddmkm		Nvidia	
+Nvmedisk	Performance,Energy,Risky		
+nvraid	Performance,Energy,Risky	Аппаратные RAID-контроллеры	
+nvstor	Performance,Energy,Risky	Nvidia	
+OneSyncSvc	Performance,Energy,Risky		
+p2pimsvc	Performance,Energy,Risky		
+p2psvc	Performance,Energy,Risky		
+P9Rdr	Performance,Energy,Risky	Перенаправитель Plan 9	
+P9RdrService	Performance,Energy,Risky	Перенаправитель Plan 9	
+PСSLC Service		CrystalCry	
+parport	Performance,Energy,Risky		
+partmgr			
+passthruparser			
+PcaSvc	Performance,Energy,Risky		
+pci			
+pciide	Performance,Energy,Risky	IDE интерфейс	IDE
+pcip			
+pcmcia	Performance,Energy,Risky		
+pcw			
+pdc			
+peauth	Performance,Energy,Risky	Xbox DVR	
+PeerDistSvc	Performance,Energy,Risky		
+PenService	Performance,Energy,Risky		
+perceptionsimulation	Performance,Energy,Risky		
+percsas2i	Performance,Energy,Risky	Аппаратные RAID-контроллеры / Dell PERC	
+percsas3i	Performance,Energy,Risky	Аппаратные RAID-контроллеры / Dell PERC	
+PerfHost	Performance,Energy,Risky		
+PhoneSvc	Performance,Energy,Risky		
+PHYMEM		Игровые центры и периферия	
+PicoStreamingMicrophone*		Pico	
+PicoStreamingSpeaker		Pico	
+PimIndexMaintenanceSvc	Performance,Energy,Risky		
+pktmon	Performance,Energy,Risky		
+pla	Performance,Energy,Risky		
+plugplay	Performance,Energy,Risky		
+PlutonHeci	Performance,Risky	Криптопроцессор Pluton	
+PlutonHsp2	Performance,Risky	Криптопроцессор Pluton	
+pmem	Performance,Energy,Risky		
+pnpmem	Performance,Energy,Risky		
+PNRPAutoReg	Performance,Energy,Risky		
+PNRPsvc	Performance,Energy,Risky		
+PolicyAgent			
+portcfg	Performance,Energy,Risky		
+power			
+pptpminiport	Performance,Energy,Risky		VPN_Proxy
+PrintDeviceConfigurationService	Performance,Risky		
+PrintNotify	Performance,Energy,Risky		
+PrintScanBrokerService	Performance,Risky		
+printworkflowusersvc	Performance,Energy,Risky		Printer
+PRM	Performance,Energy,Risky		
+processor	Performance,Risky		
+profsvc			
+ps_service		Pico	
+psched			
+PushToInstall	Performance,Energy,Risky		
+pvhdparser			
+pvscsi	Performance,Energy,Risky		
+Qcamain10x64		Сетевой адаптер Qualcomm	
+QcomWlanSrv		Сетевой адаптер Qualcomm	
+QWAVE	Performance,Energy,Risky		
+qwavedrv	Performance,Energy,Risky		
+ramdisk	Performance,Energy,Risky		
+ramparser			
+rasacd	Performance,Energy,Risky		
+rasagilevpn	Performance,Energy,Risky		VPN_Proxy
+RasAuto	Performance,Energy,Risky		
+rasl2tp	Performance,Energy,Risky		VPN_Proxy
+RasMan			
+raspppoe	Performance,Energy,Risky		VPN_Proxy
+rassstp	Performance,Energy,Risky		VPN_Proxy
+Razer Elevation Service		Игровые центры и периферия / Razer	
+Razer Game Manager Service		Игровые центры и периферия / Razer	
+Razer Game Manager Service 3		Игровые центры и периферия / Razer	
+Razer Synapse Service		Игровые центры и периферия / Razer	
+rdbss	Performance,Energy,Risky		SharedDirsAndDisks, Domain
+rdmandk	Performance,Energy,Risky		
+rdpbus	Performance,Energy,Risky	Удаленный рабочий стол	RDPClient, RDPServer
+rdpdr	Performance,Energy,Risky	Удаленный рабочий стол	RDPClient, RDPServer
+rdpvideominiport	Performance,Energy,Risky	Удаленный рабочий стол	RDPClient, RDPServer
+rdyboost			
+refs	Performance,Energy,Risky	Файловая система ReFS	REFS
+refsdedupsvc	Performance,Risky	Файловая система ReFS	
+ReFSv1	Performance,Energy,Risky	Файловая система ReFS	
+RemoteAccess	Performance,Energy,Risky		
+RemoteRegistry	Performance,Energy,Risky		
+RetailDemo	Performance,Energy,Risky		
+rfcomm	Performance,Energy,Risky		Bluetooth
+rhproxy	Performance,Energy,Risky		
+RmSvc			
+ROG Live Service		Игровые центры и периферия / Asus	
+RoutePolicy	Performance,Energy,Risky		
+rpceptmapper			
+RpcLocator	Performance,Energy,Risky		
+rpcss			
+rspndr	Performance,Energy,Risky		
+rt640x64		Realtek	
+RtkAudioUniversalService		Realtek	
+RtkBtFilter		Realtek	
+RtkBtManServ		Realtek	
+RtlWlan*		Realtek	
+rtump64x64		Realtek	
+rtux64w10		Realtek	
+RzActionSvc		Игровые центры и периферия / Razer	
+RzCommon		Игровые центры и периферия / Razer	
+RzDev*		Игровые центры и периферия / Razer	
+s3cap	Performance,Energy,Risky		
+samss			
+sbp2port	Performance,Energy,Risky		
+SCardSvr	Performance,Energy,Risky		
+ScDeviceEnum	Performance,Energy,Risky	Смарт-карта	
+scfilter	Performance,Energy,Risky		
+schedule			
+scmbus	Performance,Energy,Risky		
+SCPolicySvc	Performance,Energy,Risky	Смарт-карта	
+sdbus			
+Sdfrd	Performance,Energy,Risky		
+SDRSVC	Performance,Energy,Risky		
+sdstor			
+seclogon	Performance,Energy,Risky		RazerSynapse
+SecurityHealthService			
+SEMgrSvc	Performance,Energy,Risky		
+SENS	Performance,Energy,Risky		
+Sense	Performance,Energy,Risky		
+SensorDataService	Performance,Energy,Risky		
+SensorService	Risky		ScreenOrientation
+SensrSvc	Performance,Risky		ScreenOrientation
+sercx	Performance,Energy,Risky	Последовательный порт	
+sercx2	Performance,Energy,Risky	Последовательный порт	
+serenum	Performance,Energy,Risky		
+serial	Performance,Energy,Risky	Последовательный порт	
+sermouse	Performance,Energy,Risky		Domain
+SessionEnv	Performance,Energy,Risky		
+sfloppy	Performance,Energy,Risky		
+sgrmagent	Performance,Energy,Risky		
+SgrmBroker	Performance,Energy,Risky		
+SharedAccess			
+SharedRealitySvc	Performance,Energy,Risky		
+ShellHWDetection	Performance,Energy,Risky		BitLocker
+shpamsvc	Performance,Energy,Risky		
+sisraid2	Performance,Energy,Risky	Аппаратные RAID-контроллеры / SiS	
+sisraid4	Performance,Energy,Risky	Аппаратные RAID-контроллеры / SiS	
+smartsamd	Performance,Energy,Risky		
+smbdirect	Performance,Energy,Risky		
+smphost	Performance,Energy,Risky		
+SmsRouter	Performance,Energy,Risky		
+SNMPTRAP	Performance,Energy,Risky		
+Spaceparser	Performance,Energy,Risky		HyperV
+spaceport			
+spatialgraphfilter	Performance,Energy,Risky		VirtualDesktop, VR_WMR
+spbcx	Performance,Energy,Risky	Устройства ввода / Тачпад, сенсорный экран и ACPI	TouchPad, TouchScreen
+spectrum	Performance,Energy,Risky		
+Spooler	Performance,Energy,Risky		Printer
+sppsvc			
+srv2			
+srvnet			
+ssdevfactory		Игровые центры и периферия / SteelSeries	
+SSDPSRV	Performance,Energy,Risky		
+ssh-agent	Performance,Energy,Risky		
+SstpSvc	Performance,Energy,Risky		VPN_Proxy
+staterepository			
+Steam Client Service		Игровые лаунчеры	
+SteelSeries_Sonar_VAD		Игровые центры и периферия / SteelSeries	
+SteelSeriesGGUpdateServiceProxy		Игровые центры и периферия / SteelSeries	
+stexstor	Performance,Energy,Risky	Аппаратные RAID-контроллеры	
+stisvc	Performance,Energy,Risky		Printer
+storahci			
+storflt	Performance,Energy,Risky		HyperV
+stornvme			
+storqosflt	Performance,Energy,Risky		HyperV
+StorSvc	Performance,Energy,Risky		MSStore, Xbox
+storufs	Performance,Energy,Risky		
+storvsc	Performance,Energy,Risky		HyperV
+storvsp			
+STR		CrystalCry	
+svsvc	Performance,Energy,Risky		
+swenum			
+swprv			
+synth3dvsc	Performance,Energy,Risky		HyperV
+SysMain	Performance,Energy,Risky		
+systemeventsbroker			
+tabletinputservice	Performance,Energy,Risky		ScreenKeyboard
+TapiSrv	Performance,Energy,Risky		
+tcpip			
+tcpip6			
+tcpipreg	Performance,Energy,Risky		
+tdx			
+telemetry	Performance,Energy,Risky	Intel	
+terminpt	Performance,Energy,Risky	Удаленный рабочий стол	RDPClient, RDPServer
+TermService	Performance,Energy,Risky	Удаленный рабочий стол	RDPClient, RDPServer, HyperV
+TextInputManagementService			
+Themes	Performance,Energy,Risky		Domain
+TieringEngineService	Performance,Energy,Risky		
+timebrokersvc			
+TokenBroker			
+tpm			
+TrkWks	Performance,Energy,Risky		
+TroubleshootingSvc	Performance,Energy,Risky		
+TrustedInstaller			
+tsusbflt	Performance,Energy,Risky	Удаленный рабочий стол	RDPClient, RDPServer
+tsusbgd	Performance,Energy,Risky	Удаленный рабочий стол	RDPClient, RDPServer
+tsusbhub	Performance,Energy,Risky	Удаленный рабочий стол	RDPClient, RDPServer
+tunnel	Performance,Energy,Risky		
+tzautoupdate	Performance,Energy,Risky		
+uaspstor	Performance,Energy,Risky		ExternalDrives
+ucmcx0101	Performance,Energy,Risky	USB / Type-C	USBC
+ucmtcpcicx0101	Performance,Energy,Risky	USB / Type-C	
+ucmucsiacpiclient	Performance,Energy,Risky	USB / Type-C	USBC
+ucmucsicx0101	Performance,Energy,Risky	USB / Type-C	USBC
+UCPD	Performance,Energy,Risky		
+ucx01000		USB	
+udecx	Performance,Energy,Risky		MobNetwork
+udfs	Performance,Energy,Risky	Дискета и компакт диск / Компакт диск	CDDrive
+UdkUserSvc			
+uefi	Performance,Energy,Risky		
+uevagentdriver	Performance,Energy,Risky		
+UevAgentService	Performance,Energy,Risky		
+ufx01000	Performance,Energy,Risky		
+ufxchipidea	Performance,Energy,Risky		
+ufxsynopsys	Performance,Energy,Risky		USBSynopsys
+uhssvc	Performance,Energy,Risky		
+uiomap	Performance,Risky		
+umbus			
+umpass	Performance,Energy,Risky		
+UmRdpService	Performance,Energy,Risky	Удаленный рабочий стол	RDPClient, RDPServer
+UnionFS	Performance,Risky		
+UnistoreSvc			
+upnphost	Performance,Energy,Risky		
+urschipidea	Performance,Energy,Risky		
+urscx01000	Performance,Energy,Risky		USBSynopsys
+urssynopsys	Performance,Energy,Risky		USBSynopsys
+Usb4DeviceRouter	Performance,Energy,Risky	Маршрутизаторы USB4 и Thunderbold 3	
+Usb4HostRouter	Performance,Energy,Risky	Маршрутизаторы USB4 и Thunderbold 3	
+usbaudio	Performance,Energy,Risky	USB	USBAudio
+usbaudio2	Performance,Energy,Risky	USB	USBAudio
+usbccgp		USB	
+usbcir	Performance,Energy,Risky		
+usbehci		USB	
+usbhub		USB	
+usbhub3		USB	
+usbohci		USB	
+usbprint	Performance,Energy,Risky		Printer
+usbser	Performance,Energy,Risky		LEDScreen, Controller, MobNetwork
+usbstor			
+usbuhci		Устройства ввода / Клавиатура и компьютерная мышь	
+usbvideo			
+usbxhci		USB	
+UserDataSvc	Performance,Energy,Risky		
+usermanager			
+UsoSvc			
+VacSvc	Performance,Energy,Risky		
+VaultSvc	Performance,Energy,Risky		WindowsHello
+vdrvroot	Performance,Energy,Risky		IsoMount, HyperV, WSL
+vds			
+verifierext	Performance,Energy,Risky		
+vhdmp	Performance,Energy,Risky		IsoMount, HyperV, WSL
+vhdparser			
+vhf			
+vid			
+VirtualDesktop.Service.exe			
+Virtualrender	Performance,Energy,Risky		
+VMAuthdService		VMware	
+vmbus	Performance,Energy,Risky		HyperV, WSL
+vmbushid	Performance,Energy,Risky		HyperV
+vmbusproxy 			
+vmbusr			
+vmci		VMware	
+vmcompute			
+vmgid	Performance,Energy,Risky		HyperV
+vmicguestinterface	Performance,Energy,Risky		HyperV
+vmicheartbeat	Performance,Energy,Risky		HyperV
+vmickvpexchange	Performance,Energy,Risky		HyperV
+vmicrdv	Performance,Energy,Risky		HyperV
+vmicshutdown	Performance,Energy,Risky		HyperV
+vmictimesync	Performance,Energy,Risky		HyperV
+vmicvmsession	Performance,Energy,Risky		HyperV
+vmicvss	Performance,Energy,Risky		HyperV
+vmms			
+VMnet*		VMware	
+vmsmp			
+VMSNPXY			
+VMSP			
+VmsProxy			
+VMSVSF			
+VMSVSP			
+vmusb*		VMware	
+VMware*		VMware	
+vmx86		VMware	
+volmgr		Дисковый том Windows	
+volmgrx			
+volsnap		Дисковый том Windows	
+volume		Дисковый том Windows	
+vpci	Performance,Energy,Risky		
+vpcivsp			
+vsmraid	Performance,Energy,Risky	Аппаратные RAID-контроллеры / VIA	
+VSS			
+vstxraid	Performance,Energy,Risky	Аппаратные RAID-контроллеры / VIA	
+vwifibus	Performance,Energy,Risky		WiFi, RtlWlan
+vwififlt	Performance,Energy,Risky		WiFi, RtlWlan
+vwifimp			
+w32time			
+WaaSMedicSvc			
+wacompen	Performance,Energy,Risky		
+WalletService	Performance,Energy,Risky		
+wanarp			
+wanarpv6	Performance,Energy,Risky		
+WarpJITSvc	Performance,Energy,Risky		
+wbengine	Performance,Energy,Risky		
+WbioSrvc	Performance,Energy,Risky		WindowsHello
+wcifs	Performance,Energy,Risky		MSStore, HyperV, WSL
+wcmsvc			
+wcncsvc	Performance,Energy,Risky		VirtualDesktop, MiraCast
+wcnfs	Performance,Energy,Risky		
+wdboot			
+wdf01000			
+wdfilter			
+WdiServiceHost	Performance,Energy,Risky		
+WdiSystemHost	Performance,Energy,Risky		
+wdiwifi	Performance,Energy,Risky		WiFi, RtlWlan
+wdmcompanionfilter	Performance,Energy,Risky		WebCam
+wdnisdrv			
+WdNisSvc			
+WebClient	Performance,Energy,Risky		
+webthreatdef			
+webthreatdefsvc	Performance,Energy,Risky		
+webthreatdefusersvc	Performance,Energy,Risky		
+wecsvc	Performance,Energy,Risky		
+WEPHOSTSVC	Performance,Energy,Risky		
+wercplsupport	Performance,Energy,Risky		
+WerSvc			
+WFDSConMgrSvc			
+wfplwfs			
+whesvc	Performance,Energy,Risky		
+WiaRpc	Performance,Energy,Risky		
+WifiCx	Performance,Energy,Risky		WiFi
+wimmount	Performance,Energy,Risky		
+WinDefend			
+WindowsTrustedRT	Performance,Energy,Risky		TrustedRT
+WindowsTrustedRTProxy	Performance,Energy,Risky		TrustedRT
+winhttpautoproxysvc			
+WinI3C	Performance,Risky	Устройства I3C	
+winmad	Performance,Energy,Risky		
+winmgmt			
+winnat	Performance,Energy,Risky		HyperV, WSL
+WinRM	Performance,Energy,Risky		
+winusb		USB	
+winverbs	Performance,Energy,Risky		
+wisvc	Performance,Energy,Risky		
+WlanSvc	Performance,Energy,Risky		CloudflareWarp, WiFi, RtlWlan
+wlidsvc	Performance,Energy,Risky		MSAccount, OneDrive, WindowsHello, Domain, MSStore, Xbox
+wlpasvc	Performance,Energy,Risky		
+WManSvc	Performance,Energy,Risky		
+wmiacpi	Performance,Energy,Risky		Battery
+wmiApSrv	Performance,Energy,Risky		
+WMPNetworkSvc	Performance,Energy,Risky		
+wof			
+workfolderssvc	Performance,Energy,Risky		
+WpcMonSvc	Performance,Energy,Risky		
+WPDBusEnum	Performance,Energy,Risky		
+wpdupfltr			
+WpnService	Performance,Energy,Risky		StartButton
+wpnuserservice			
+ws2ifsl	Performance,Energy,Risky		
+WSAIFabricSvc	Performance,Energy,Risky		
+wscsvc			
+WSearch	Performance,Energy,Risky		
+Wtd	Performance,Energy,Risky		
+wuauserv			MSStore, Xbox
+wudfpf			
+wudfrd	Performance,Energy,Risky		VirtualDesktop, MiraCast, RDPServer, Bluetooth, WindowsHello, MobNetwork
+WUDFWpdFs	Performance,Energy,Risky		
+WwanSvc	Performance,Energy,Risky		TrafficLimit, MobNetwork
+XblAuthManager	Performance,Energy,Risky		Xbox
+XblGameSave	Performance,Energy,Risky		Xbox
+xboxgip	Performance,Energy,Risky		Xbox
+XboxGipSvc	Performance,Energy,Risky		
+XboxNetApiSvc	Performance,Energy,Risky		Xbox
+xinputhid	Performance,Energy,Risky		Controller
+xusb22			Controller
+YandexBrowserService		Браузеры	
+ZTDNS	Performance,Energy,Risky		
+ZTHELPER	Performance,Energy,Risky		
